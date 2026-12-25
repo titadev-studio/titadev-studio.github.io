@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tita Dev · Estudio Indie</title>
-  <meta name="description" content="Apps simples, precisas y transparentes con tus datos." />
-  <meta property="og:title" content="Tita Dev · Estudio Indie" />
-  <meta property="og:description" content="Apps simples, precisas y transparentes con tus datos." />
+  <title>Tita Dev · Indie Studio</title>
+  <meta name="description" content="Simple, accurate, and privacy-respecting apps." />
+  <meta property="og:title" content="Tita Dev · Indie Studio" />
+  <meta property="og:description" content="Simple, accurate, and privacy-respecting apps." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="assets/icon-estudio.png" />
   <style>
@@ -74,9 +74,9 @@
 </head>
 <body>
   <section class="hero">
-    <div class="badge">ESTUDIO INDIE</div>
+    <div class="badge">INDIE STUDIO</div>
     <h1>Tita Dev</h1>
-    <p id="scramble">Apps simples, precisas y transparentes con tus datos.</p>
+    <p id="scramble">Simple, accurate, and privacy-respecting apps.</p>
   </section>
 
   <main class="container">
@@ -90,11 +90,11 @@
         </div>
         <h2 class="card-title">Piscaven</h2>
       </div>
-      <p class="card-description">Pronóstico meteorológico local con radar de precipitación, actividad solar y lunar.</p>
-      <p class="card-note">Incluye anuncios de Google AdMob para mantener la app gratuita.</p>
+      <p class="card-description">Local weather forecast with precipitation radar, solar and lunar activity.</p>
+      <p class="card-note">Includes Google AdMob ads to keep the app free.</p>
       <div class="card-links">
-        <a href="piscaven.html" class="link-primary">Ver detalles de Piscaven →</a>
-        <a href="privacy.html" class="link-secondary">Política de Privacidad →</a>
+        <a href="piscaven.html" class="link-primary">View Piscaven details →</a>
+        <a href="privacy.html" class="link-secondary">Privacy Policy →</a>
       </div>
     </article>
 
@@ -107,9 +107,9 @@
         </div>
         <h2 class="card-title">App 2</h2>
       </div>
-      <p class="card-description">Próximamente. Descripción de la segunda aplicación.</p>
+      <p class="card-description">Coming soon. Description of the second application.</p>
       <div class="card-links">
-        <a href="#" class="link-primary" onclick="alert('Próximamente'); return false;">Ver detalles →</a>
+        <a href="#" class="link-primary" onclick="alert('Coming soon'); return false;">View details →</a>
       </div>
     </article>
 
@@ -122,9 +122,9 @@
         </div>
         <h2 class="card-title">App 3</h2>
       </div>
-      <p class="card-description">Próximamente. Descripción de la tercera aplicación.</p>
+      <p class="card-description">Coming soon. Description of the third application.</p>
       <div class="card-links">
-        <a href="#" class="link-primary" onclick="alert('Próximamente'); return false;">Ver detalles →</a>
+        <a href="#" class="link-primary" onclick="alert('Coming soon'); return false;">View details →</a>
       </div>
     </article>
 
@@ -136,9 +136,9 @@
             <path d="m22 7-10 5L2 7"/>
           </svg>
         </div>
-        <h2 class="card-title">Contacto</h2>
+        <h2 class="card-title">Contact</h2>
       </div>
-      <p class="card-description">¿Consultas o soporte? Escribinos a <a href="mailto:titadev@proton.me" class="link-secondary">titadev@proton.me</a></p>
+      <p class="card-description">Questions or support? Write to us at <a href="mailto:titadev@proton.me" class="link-secondary">titadev@proton.me</a></p>
     </article>
 
     <article class="card">
@@ -150,14 +150,14 @@
         </div>
         <h2 class="card-title">Legal</h2>
       </div>
-      <p class="card-description">Transparencia total sobre tus datos. Leé cómo tratamos la información.</p>
+      <p class="card-description">Full transparency about your data. Read how we handle information.</p>
       <div class="card-links">
-        <a href="privacy.html" class="link-secondary">Política de Privacidad →</a>
+        <a href="privacy.html" class="link-secondary">Privacy Policy →</a>
       </div>
     </article>
   </main>
 
-  <footer>© 2026 Tita Dev · Hecho con precisión</footer>
+  <footer>© 2026 Tita Dev · Built with precision</footer>
 
   <script>
     function escapeHtml(str) {
@@ -202,9 +202,9 @@
     const el = document.getElementById('scramble');
     const fx = new TextScramble(el);
     const phrases = [
-      'Apps simples, precisas y transparentes con tus datos.',
-      'Sin cuentas. Sin rastreo innecesario. Sin letra chica.',
-      'Hecho por un estudio indie. Pensado para vos.'
+      'Simple, accurate, and privacy-respecting apps.',
+      'No accounts. No unnecessary tracking. No fine print.',
+      'Built by an indie studio. Designed for you.'
     ];
     let n = 0;
     const next = () => { fx.setText(phrases[n]).then(() => setTimeout(next, 5500)); n = (n+1)%phrases.length; };
