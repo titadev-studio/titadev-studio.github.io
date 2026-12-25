@@ -35,7 +35,7 @@
       background-clip: text; margin-bottom: 1rem; letter-spacing: -0.02em;
     }
     .hero p {
-      font-size: 1.1rem; color: #8b9bb4; max-width: 600px; margin: 0 auto;
+      font-size: 1.1rem; color: #9aa9c0; max-width: 600px; margin: 0 auto;
       min-height: 1.6em;
     }
     .hero p .scramble-char { color: #4fc3f7; opacity: 0.75; }
@@ -53,11 +53,16 @@
     }
     .card-icon svg { width: 24px; height: 24px; }
     .card-title { font-size: 1.4rem; font-weight: 600; color: #ffffff; }
-    .card-description { color: #8b9bb4; font-size: 0.95rem; margin-bottom: 0.5rem; }
-    .card-note { font-size: 0.85rem; color: #6b7a94; font-style: italic; margin-bottom: 1rem; }
-    .card-links { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
-    .link-primary { color: #7b9cff; text-decoration: none; font-weight: 500; font-size: 0.95rem; display: inline-block; }
-    .link-primary:hover { text-decoration: underline; }
+    .card-description { color: #9aa9c0; font-size: 0.95rem; margin-bottom: 0.5rem; }
+    .card-note { font-size: 0.85rem; color: #7d8ca6; font-style: italic; margin-bottom: 1rem; }
+    .card-links { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.25rem; }
+    .btn-primary-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #4fc3f7; color: #0a0e17; padding: 12px 20px; border-radius: 12px;
+      font-weight: 600; text-decoration: none; font-size: 0.95rem; width: fit-content;
+      transition: all 0.2s;
+    }
+    .btn-primary-link:hover { background: #7dd3fc; text-decoration: none; transform: translateY(-1px); }
     .link-secondary { color: #4fc3f7; text-decoration: none; font-size: 0.9rem; display: inline-block; }
     .link-secondary:hover { text-decoration: underline; }
     footer {
@@ -93,7 +98,7 @@
       <p class="card-description">Local weather forecast with precipitation radar, solar and lunar activity.</p>
       <p class="card-note">Includes Google AdMob ads to keep the app free.</p>
       <div class="card-links">
-        <a href="piscaven.html" class="link-primary">View Piscaven details →</a>
+        <a href="piscaven.html" class="btn-primary-link">View Piscaven details →</a>
         <a href="privacy.html" class="link-secondary">Privacy Policy →</a>
       </div>
     </article>
