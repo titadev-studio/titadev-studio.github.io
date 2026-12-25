@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tita Dev · Estudio Indie</title>
+  <meta name="description" content="Apps simples, precisas y transparentes con tus datos." />
+  <meta property="og:title" content="Tita Dev · Estudio Indie" />
+  <meta property="og:description" content="Apps simples, precisas y transparentes con tus datos." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/icon-estudio.png" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #0a0e17;
+      color: #e5e7eb;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero { text-align: center; padding: 4rem 1.5rem 3rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.4rem 1rem; border: 1px solid #1e3a5f; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em;
+      color: #4fc3f7; background: rgba(79, 195, 247, 0.05); margin-bottom: 1.5rem;
+    }
+    .badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #4fc3f7; }
+    .hero h1 {
+      font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 700;
+      background: linear-gradient(135deg, #ffffff 0%, #4fc3f7 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; margin-bottom: 1rem; letter-spacing: -0.02em;
+    }
+    .hero p {
+      font-size: 1.1rem; color: #8b9bb4; max-width: 600px; margin: 0 auto;
+      min-height: 1.6em;
+    }
+    .hero p .scramble-char { color: #4fc3f7; opacity: 0.75; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.5rem 3rem; width: 100%; flex: 1; }
+    .card {
+      background: #0f1623; border: 1px solid #1a2332; border-radius: 16px;
+      padding: 1.75rem; margin-bottom: 1.25rem; transition: border-color 0.2s ease;
+    }
+    .card:hover { border-color: #2a3a52; }
+    .card-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .card-icon {
+      width: 48px; height: 48px; border-radius: 12px; background: #152238;
+      border: 1px solid #1e3a5f; display: flex; align-items: center;
+      justify-content: center; color: #4fc3f7; flex-shrink: 0;
+    }
+    .card-icon svg { width: 24px; height: 24px; }
+    .card-title { font-size: 1.4rem; font-weight: 600; color: #ffffff; }
+    .card-description { color: #8b9bb4; font-size: 0.95rem; margin-bottom: 0.5rem; }
+    .card-note { font-size: 0.85rem; color: #6b7a94; font-style: italic; margin-bottom: 1rem; }
+    .card-links { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+    .link-primary { color: #7b9cff; text-decoration: none; font-weight: 500; font-size: 0.95rem; display: inline-block; }
+    .link-primary:hover { text-decoration: underline; }
+    .link-secondary { color: #4fc3f7; text-decoration: none; font-size: 0.9rem; display: inline-block; }
+    .link-secondary:hover { text-decoration: underline; }
+    footer {
+      text-align: center; padding: 2rem 1.5rem; color: #5a6a82;
+      font-size: 0.85rem; border-top: 1px solid #1a2332; margin-top: 1rem;
+    }
+    @media (max-width: 480px) {
+      .hero { padding: 3rem 1rem 2rem; }
+      .container { padding: 0 1rem 2rem; }
+      .card { padding: 1.25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero p { animation: none; } }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="badge">ESTUDIO INDIE</div>
+    <h1>Tita Dev</h1>
+    <p id="scramble">Apps simples, precisas y transparentes con tus datos.</p>
+  </section>
+
+  <main class="container">
+    <article class="card">
+      <div class="card-header">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.5 19a4.5 4.5 0 1 0 0-9 6 6 0 0 0-11.86 1A4 4 0 0 0 6 19h11.5z"/>
+            <path d="M8 21v2"/><path d="M12 21v2"/><path d="M16 21v2"/>
+          </svg>
+        </div>
+        <h2 class="card-title">Piscaven</h2>
+      </div>
+      <p class="card-description">Pronóstico meteorológico local con radar de precipitación, actividad solar y lunar.</p>
+      <p class="card-note">Incluye anuncios de Google AdMob para mantener la app gratuita.</p>
+      <div class="card-links">
+        <a href="piscaven.html" class="link-primary">Ver detalles de Piscaven →</a>
+        <a href="privacy.html" class="link-secondary">Política de Privacidad →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <h2 class="card-title">App 2</h2>
+      </div>
+      <p class="card-description">Próximamente. Descripción de la segunda aplicación.</p>
+      <div class="card-links">
+        <a href="#" class="link-primary" onclick="alert('Próximamente'); return false;">Ver detalles →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+          </svg>
+        </div>
+        <h2 class="card-title">App 3</h2>
+      </div>
+      <p class="card-description">Próximamente. Descripción de la tercera aplicación.</p>
+      <div class="card-links">
+        <a href="#" class="link-primary" onclick="alert('Próximamente'); return false;">Ver detalles →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 5L2 7"/>
+          </svg>
+        </div>
+        <h2 class="card-title">Contacto</h2>
+      </div>
+      <p class="card-description">¿Consultas o soporte? Escribinos a <a href="mailto:titadev@proton.me" class="link-secondary">titadev@proton.me</a></p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h2 class="card-title">Legal</h2>
+      </div>
+      <p class="card-description">Transparencia total sobre tus datos. Leé cómo tratamos la información.</p>
+      <div class="card-links">
+        <a href="privacy.html" class="link-secondary">Política de Privacidad →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>© 2026 Tita Dev · Hecho con precisión</footer>
+
+  <script>
+    function escapeHtml(str) {
+      return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+    class TextScramble {
+      constructor(el) {
+        this.el = el;
+        this.chars = 'абвгдеёжзийклмнопрстуфхцчшщъыьэюяαβγδεζηθικλμνξοπρστυφχψω';
+        this.update = this.update.bind(this);
+      }
+      setText(newText) {
+        const old = this.el.innerText;
+        const len = Math.max(old.length, newText.length);
+        const p = new Promise(res => this.resolve = res);
+        this.queue = [];
+        for (let i = 0; i < len; i++) {
+          const from = old[i] || '', to = newText[i] || '';
+          const start = Math.floor(Math.random() * 70);
+          const end = start + Math.floor(Math.random() * 70);
+          this.queue.push({ from, to, start, end });
+        }
+        cancelAnimationFrame(this.frameRequest);
+        this.frame = 0; this.update();
+        return p;
+      }
+      update() {
+        let out = '', done = 0;
+        for (let i = 0; i < this.queue.length; i++) {
+          let { from, to, start, end, char } = this.queue[i];
+          if (this.frame >= end) { done++; out += escapeHtml(to); }
+          else if (this.frame >= start) {
+            if (!char || Math.random() < 0.12) { char = this.chars[Math.floor(Math.random()*this.chars.length)]; this.queue[i].char = char; }
+            out += `<span class="scramble-char">${escapeHtml(char)}</span>`;
+          } else { out += escapeHtml(from); }
+        }
+        this.el.innerHTML = out;
+        if (done === this.queue.length) this.resolve();
+        else { this.frameRequest = requestAnimationFrame(this.update); this.frame++; }
+      }
+    }
+    const el = document.getElementById('scramble');
+    const fx = new TextScramble(el);
+    const phrases = [
+      'Apps simples, precisas y transparentes con tus datos.',
+      'Sin cuentas. Sin rastreo innecesario. Sin letra chica.',
+      'Hecho por un estudio indie. Pensado para vos.'
+    ];
+    let n = 0;
+    const next = () => { fx.setText(phrases[n]).then(() => setTimeout(next, 5500)); n = (n+1)%phrases.length; };
+    setTimeout(next, 2000);
+  </script>
+</body>
+</html>
