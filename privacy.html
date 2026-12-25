@@ -15,65 +15,65 @@
     li { margin-bottom: 8px; }
     .back { display:inline-block; margin-bottom:20px; color:#8b9bb4; text-decoration:none; font-size:0.9rem; }
     .back:hover { color:#4fc3f7; }
+    .note { font-size:0.85rem; color:#6b7a94; font-style:italic; }
   </style>
 </head>
 <body>
   <a href="index.html" class="back">← Back to studio</a>
   <div class="container">
     <h1>Privacy Policy of Tita Dev</h1>
-    <p><strong>Last updated:</strong> December 26, 2026</p>
+    <p><strong>Last updated:</strong> December 25, 2026</p>
 
     <h2>1. Data Controller</h2>
-    <p>The data controller is <strong>Tita Dev</strong>, contact email: <a href="mailto:titadev@proton.me">titadev@proton.me</a>.</p>
+    <p>The data controller is <strong>Tita Dev</strong> (indie developer). Contact: <a href="mailto:titadev@proton.me">titadev@proton.me</a>. We do not operate servers that store your personal data.</p>
 
-    <h2>2. Data We Collect and Why</h2>
-    <p>Our applications work primarily locally on your device. <strong>We do not collect, store, or transmit personal data to our own servers.</strong></p>
+    <h2>2. What We Collect and Why</h2>
+    <p>Tita Dev's apps (such as Piscaven, a weather and solunar forecast tool for outdoor activities like fishing and hunting) are designed to work on your device. <strong>We do not build profiles about you, and we do not sell your data.</strong> However, to deliver the forecast, some information is sent to third-party services:</p>
     <ul>
-      <li><strong>Location Data:</strong> Only requested when the user explicitly presses the "Use my location" button. Used solely to obtain the weather forecast for your area and processed locally.</li>
-      <li><strong>Advertising Identifier:</strong> Collected by our advertising partners (see section 4) to show relevant ads. You can reset it in your device settings.</li>
+      <li><strong>Location (approximate coordinates):</strong> requested only when you explicitly tap "Use my location". It is used to fetch the weather for your area and is not stored by us.</li>
+      <li><strong>IP address:</strong> transmitted to the third-party map and weather providers when they return data to your device (see section 3).</li>
+      <li><strong>Advertising Identifier (AAID / IDFA):</strong> used by our ad partner to serve and measure ads (see section 4).</li>
     </ul>
+    <p class="note">Legal basis (GDPR): location data is processed on the basis of your consent (Art. 6(1)(a)); advertising identifiers are processed on the basis of consent where required in the EEA/UK, or legitimate interest otherwise.</p>
 
     <h2>3. Third-Party Services (Non-advertising)</h2>
-    <p>The app uses the following public APIs to function:</p>
+    <p>The app calls these public APIs to function. Each may receive your IP and approximate coordinates to return the requested data, under their own policies:</p>
     <ul>
-      <li><strong>MET Norway:</strong> For weather data.</li>
-      <li><strong>OpenFreeMap / OpenStreetMap:</strong> For map visualization and reverse geocoding.</li>
+      <li><strong>MET Norway</strong> (weather): <a href="https://www.met.no/en/About-us/personal-data" target="_blank" rel="noopener">https://www.met.no/en/About-us/personal-data</a></li>
+      <li><strong>OpenStreetMap / OpenFreeMap</strong> (maps & reverse geocoding): <a href="https://osm.org/privacy" target="_blank" rel="noopener">https://osm.org/privacy</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener">https://openfreemap.org/</a></li>
     </ul>
-    <p>These services may receive your IP address and approximate coordinates to deliver the requested data, according to their own privacy policies.</p>
 
     <h2>4. Advertising (Google AdMob)</h2>
-    <p>This application uses <strong>Google AdMob</strong> to display ads. Google uses your device's advertising ID and may collect usage data to personalize ads.</p>
+    <p>The app uses <strong>Google AdMob</strong> to display ads and keep the app free. Google processes your Advertising Identifier and usage data to serve and measure ads.</p>
     <ul>
-      <li>Google may use cookies or similar identifiers to track ad interaction.</li>
-      <li>You can disable ad personalization at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
-      <li>For more information, see Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</li>
+      <li>In the EEA/UK we use Google's <strong>User Messaging Platform (UMP)</strong> to ask for your consent before personalized ads are shown. You can change this choice anytime in the app settings.</li>
+      <li>Manage ad personalization at Google's <strong>My Ad Center</strong>: <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">https://myadcenter.google.com/</a>.</li>
+      <li>Details: Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Advertising</a> page.</li>
     </ul>
 
-    <h2>5. Cookie Policy</h2>
-    <p><strong>This application does not use first-party cookies.</strong> All data is processed locally on your device.</p>
-    <p>However, when third-party services are integrated (such as Google AdMob, described in section 4), they may use cookies or similar technologies:</p>
+    <h2>5. Identifiers, SDKs and Cookies</h2>
+    <p>This is a native mobile app, not a website, so it does not use first-party cookies. Advertising and map SDKs may use:</p>
     <ul>
-      <li><strong>Third-party cookies:</strong> Google AdMob may use cookies to personalize ads and measure their performance. These cookies are managed by Google, not by Tita Dev.</li>
-      <li><strong>Device identifiers:</strong> AdMob uses your device's advertising ID to show relevant ads.</li>
+      <li><strong>Advertising identifiers</strong> (AAID on Android, IDFA on iOS) instead of cookies.</li>
+      <li><strong>SDKs</strong> (Google Mobile Ads SDK) that may store limited data on-device for ad delivery and frequency capping.</li>
+      <li><strong>Cookies</strong> only if an embedded web view is ever used to open a third-party page; those are governed by that third party.</li>
     </ul>
-    <p><strong>How to manage cookies:</strong></p>
-    <ul>
-      <li>You can disable Google ad personalization at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
-      <li>You can reset your advertising ID in your Google device settings.</li>
-      <li>You can delete the app at any time to erase all local data.</li>
-    </ul>
-    <p>For more information about Google cookies, see their <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">Cookie Policy</a>.</p>
+    <p>Deleting the app removes any data stored on your device.</p>
 
-    <h2>6. Your Rights (GDPR and Local Laws)</h2>
-    <p>In accordance with the General Data Protection Regulation (GDPR) and local laws, you have the right to:</p>
-    <ul>
-      <li><strong>Access and Rectification:</strong> Request what data we have (in this case, none on our servers).</li>
-      <li><strong>Right to be Forgotten (Erasure):</strong> You can delete the app from your device at any time, which erases all local data.</li>
-      <li><strong>Withdrawal of Consent:</strong> You can revoke location permission or reset your advertising ID in your device settings at any time.</li>
-    </ul>
+    <h2>6. International Transfers</h2>
+    <p>Data may be processed outside your country — for example in the United States (Google services) or Norway (MET Norway). Where required, transfers rely on adequacy decisions or Standard Contractual Clauses. We do not control these providers' locations.</p>
 
-    <h2>7. Contact</h2>
-    <p>To exercise your rights or ask questions about this policy, write to: <a href="mailto:titadev@proton.me">titadev@proton.me</a>.</p>
+    <h2>7. Your Rights (GDPR / UK GDPR / CCPA)</h2>
+    <ul>
+      <li>Access, rectify, erase, restrict, portability and object — write to <a href="mailto:titadev@proton.me">titadev@proton.me</a>. Since we store no personal data on our servers, the practical way to "erase" is to delete the app and reset your advertising ID in device settings.</li>
+      <li>Withdraw consent anytime (location permission; ad personalization via UMP or My Ad Center).</li>
+      <li>California residents: we do not "sell" personal data; ad identifiers may be shared for advertising as described above. You may opt out via <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">My Ad Center</a> or the device-level "Limit Ad Tracking".</li>
+      <li>Complaints: you may contact your local data protection authority.</li>
+    </ul>
+    <p class="note">EU/UK representative (GDPR Art. 27): if you are in the EEA/UK and need to contact a representative, write to the email above. [See note below about whether this is required for you.]</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions or to exercise your rights: <a href="mailto:titadev@proton.me">titadev@proton.me</a>.</p>
   </div>
 </body>
 </html>
