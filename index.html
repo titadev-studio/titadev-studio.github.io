@@ -4,115 +4,106 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tita Dev · Indie Studio</title>
-<meta name="description" content="Piscaven: weather, moon and activity times for fishing and hunting.">
+<meta name="description" content="Tita Dev: simple, accurate and privacy-respecting apps.">
 <meta property="og:title" content="Tita Dev · Indie Studio">
-<meta property="og:description" content="Weather, moon and activity times for fishing and hunting.">
+<meta property="og:description" content="Simple, accurate and privacy-respecting apps.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#07131c">
 <link rel="icon" href="assets/icon-estudio.png">
+<script>
+try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+</script>
 <style>
-:root{--night:#07131c;--water:#0e2231;--line:#1d3a4f;--ink:#eaf2f5;--mist:#9db3c0;--river:#5cc8d7;--moon:#f2c46d}
+:root{--bg:#07131c;--card:#0e2231;--line:#1d3a4f;--ink:#eaf2f5;--mist:#9db3c0;--river:#5cc8d7;--accent:#f2c46d;color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f8fa;--card:#fff;--line:#cddde4;--ink:#0b2330;--mist:#47616f;--river:#0a6c7d;--accent:#8a5300;color-scheme:light}}
+:root[data-theme=light]{--bg:#f3f8fa;--card:#fff;--line:#cddde4;--ink:#0b2330;--mist:#47616f;--river:#0a6c7d;--accent:#8a5300;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--night);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:980px;margin:auto;padding:0 22px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:100%;max-width:980px;margin-left:auto;margin-right:auto;padding-left:22px;padding-right:22px}
 a{color:var(--river)}
-a:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
-nav{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
-nav b{font:700 1.2rem Georgia,serif}
-nav a{margin-left:18px;text-decoration:none;font-size:.95rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;justify-content:flex-end;gap:12px;padding-top:20px}
+button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-width:44px;height:38px;font:700 .9rem system-ui;cursor:pointer}
+header{padding-top:48px;padding-bottom:48px}
 h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.1}
-.hero{display:grid;gap:40px;padding-top:48px;padding-bottom:72px;align-items:center}
-h1{font-size:clamp(2.6rem,9vw,4.4rem);margin-bottom:20px}
+h1{font-size:clamp(3rem,12vw,5rem);margin-bottom:16px}
 .sub{color:var(--river);font-size:1.15rem;min-height:3.4em}
+.sub i{font-style:normal;color:var(--accent)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.sub i{font-style:normal;color:var(--moon)}
-.btn{display:inline-block;margin-top:22px;background:var(--moon);color:var(--night);padding:13px 24px;border-radius:8px;font-weight:700;text-decoration:none}
-figure{background:var(--water);border:1px solid var(--line);border-radius:28px;padding:24px}
-figure svg{width:100%;height:auto;display:block}
-figcaption{color:var(--mist);font-size:.85rem;margin-top:10px}
-section{border-top:1px solid var(--line);padding-top:56px;padding-bottom:56px}
-h2{font-size:2rem;margin-bottom:12px}
-p{max-width:62ch;color:var(--mist)}
-.app{display:flex;gap:16px;align-items:center;margin-bottom:18px}
-.app img{width:68px;height:68px;border-radius:16px}
-dl{display:grid;gap:0 36px;margin:28px 0}
-dl div{padding:16px 0;border-bottom:1px solid var(--line)}
-dt{font-weight:700}
-dd{color:var(--mist)}
-footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:40px;color:var(--mist);font-size:.9rem}
-@media(min-width:760px){.hero{grid-template-columns:1.15fr 1fr}dl{grid-template-columns:1fr 1fr}}
+main{flex:1;display:grid;gap:20px;align-content:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));padding-bottom:56px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--river)}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.head img{width:68px;height:68px;border-radius:16px}
+.card p{color:var(--mist)}
+.more{display:inline-block;margin-top:20px;background:#f2c46d;color:#07131c;padding:10px 20px;border-radius:8px;font-weight:700}
+footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;color:var(--mist);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
 <nav class="wrap">
-  <b>Tita Dev</b>
-  <div><a href="#piscaven">Piscaven</a><a href="#contact">Contact</a></div>
+  <button id="lang" aria-label="Cambiar a español">ES</button>
+  <button id="theme" aria-label="Light or dark theme">◐</button>
 </nav>
 
-<header class="wrap hero">
-  <div>
-    <h1>Know when it’s worth going out.</h1>
-    <p class="sub"><span class="sr">Weather, moon and activity times for fishing and hunting.</span><span id="scramble" aria-hidden="true">Weather, moon and activity times for fishing and hunting.</span></p>
-    <a class="btn" href="piscaven.html">See Piscaven</a>
-  </div>
-  <figure>
-    <svg viewBox="0 0 320 220" role="img" aria-label="Illustration of an activity curve over one day, with a moon">
-      <circle cx="262" cy="42" r="24" fill="#f2c46d"/>
-      <circle cx="252" cy="36" r="22" fill="#0e2231" opacity=".55"/>
-      <path d="M0 170C35 165 50 100 85 105S130 175 165 160S215 70 250 85S295 150 320 140V220H0Z" fill="#5cc8d7" opacity=".16"/>
-      <path d="M0 170C35 165 50 100 85 105S130 175 165 160S215 70 250 85S295 150 320 140" fill="none" stroke="#5cc8d7" stroke-width="3"/>
-      <g fill="#9db3c0" font-size="11"><text x="0" y="212">00h</text><text x="100" y="212">08h</text><text x="200" y="212">16h</text><text x="296" y="212">23h</text></g>
-    </svg>
-    <figcaption>Illustration of a day’s activity curve.</figcaption>
-  </figure>
+<header class="wrap">
+  <h1>Tita Dev</h1>
+  <p class="sub"><span class="sr" data-es="Apps simples, precisas y respetuosas de tu privacidad.">Simple, accurate and privacy-respecting apps.</span><span id="scramble" aria-hidden="true">Simple, accurate and privacy-respecting apps.</span></p>
 </header>
 
 <main class="wrap">
-  <section id="piscaven">
-    <div class="app">
-      <img src="assets/piscaven.png" alt="Piscaven icon">
-      <h2>Piscaven</h2>
-    </div>
-    <p>A weather and solunar app for fishing and hunting. Check the conditions for your spot before you leave home.</p>
-    <dl>
-      <div><dt>Activity by the hour</dt><dd>A guide based on moon, wind, pressure, daylight and rain.</dd></div>
-      <div><dt>Moon and solunar periods</dt><dd>Moon phase with major and minor periods.</dd></div>
-      <div><dt>7-day forecast</dt><dd>Temperature, wind, rain and pressure.</dd></div>
-      <div><dt>Weather alerts</dt><dd>Warnings about risky conditions ahead.</dd></div>
-      <div><dt>Satellite precipitation</dt><dd>See rain on the map.</dd></div>
-      <div><dt>Your spots</dt><dd>Search places, pick them on the map and save them.</dd></div>
-    </dl>
-    <p>Activity scores are estimates, not a guarantee. Always check official warnings before going out.</p>
-    <a class="btn" href="piscaven.html">View details</a>
-  </section>
-
-  <section id="contact">
-    <h2>Talk to us</h2>
-    <p>Questions, ideas or problems? Write to <a href="mailto:titadev@proton.me">titadev@proton.me</a>.</p>
-  </section>
+  <!-- Para sumar otra app, copiá desde <a class="card"> hasta </a> -->
+  <a class="card" href="piscaven.html">
+    <div class="head"><img src="assets/piscaven.png" alt=""><h2>Piscaven</h2></div>
+    <p data-es="Clima, luna y horarios de actividad para pesca y caza.">Weather, moon and activity times for fishing and hunting.</p>
+    <span class="more" data-es="Ver la app">View app</span>
+  </a>
 </main>
 
-<footer class="wrap">© 2026 Tita Dev · No ads, no accounts · <a href="privacy.html">Privacy Policy</a></footer>
+<footer class="wrap">© 2026 Tita Dev · <a href="mailto:titadev@proton.me">titadev@proton.me</a> · <a href="privacy.html" data-es="Privacidad (en inglés)">Privacy Policy</a></footer>
 
 <script>
-const el=document.getElementById('scramble');
-const phrases=['Weather, moon and activity times for fishing and hunting.','No accounts. No ads. Just your spot and the sky.','Built by an indie studio for early mornings.'];
+const root=document.documentElement,el=document.getElementById('scramble');
+const phrases={
+en:['Simple, accurate and privacy-respecting apps.','Built by an indie studio. Designed for you.','Made for days outdoors.'],
+es:['Apps simples, precisas y respetuosas de tu privacidad.','Hechas por un estudio independiente, pensadas para vos.','Pensadas para días al aire libre.']};
 const chars='abcdefghijklmnopqrstuvwxyz0123456789~/°';
-let n=0;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const texts=[...document.querySelectorAll('[data-es]')].map(e=>({e,en:e.textContent}));
+let lang='en',n=0,raf,timer;
 function show(text){
+  cancelAnimationFrame(raf);
+  if(still){el.textContent=text;return}
   let f=0;
   (function step(){
-    const done=Math.floor(f/2);
+    const done=Math.floor(f++/2);
     el.innerHTML=[...text].map((c,i)=>i<done||c===' '?c:i<done+8?'<i>'+chars[Math.random()*chars.length|0]+'</i>':'').join('');
-    f++;
-    if(done<text.length) requestAnimationFrame(step);
+    if(done<text.length)raf=requestAnimationFrame(step);
   })();
 }
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  show(phrases[0]);
-  setInterval(()=>show(phrases[n=(n+1)%phrases.length]),6000);
+function setLang(l){
+  lang=l;n=0;root.lang=l;
+  texts.forEach(t=>t.e.textContent=l==='es'?t.e.dataset.es:t.en);
+  const b=document.getElementById('lang');
+  b.textContent=l==='es'?'EN':'ES';
+  b.setAttribute('aria-label',l==='es'?'Switch to English':'Cambiar a español');
+  show(phrases[l][0]);
+  clearInterval(timer);
+  if(!still)timer=setInterval(()=>show(phrases[lang][n=(n+1)%3]),6000);
 }
+document.getElementById('lang').onclick=()=>{
+  const l=lang==='en'?'es':'en';
+  setLang(l);
+  try{localStorage.setItem('idioma',l)}catch(e){}
+};
+document.getElementById('theme').onclick=()=>{
+  const now=root.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+  root.dataset.theme=now==='dark'?'light':'dark';
+  try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}
+};
+let saved;
+try{saved=localStorage.getItem('idioma')}catch(e){}
+setLang(saved||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en'));
 </script>
 </body>
 </html>
