@@ -1,69 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Tita Dev</title>
-  <meta name="description" content="Privacy policy of Tita Dev and its applications." />
-  <link rel="icon" href="assets/icon-estudio.png" />
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #e5e7eb; max-width: 800px; margin: 0 auto; padding: 20px; background: #0a0e17; }
-    h1, h2 { color: #4fc3f7; }
-    a { color: #7b9cff; overflow-wrap: anywhere; }
-    .container { background: #0f1623; padding: 30px; border-radius: 12px; border: 1px solid #1a2332; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    .back { display:inline-block; margin-bottom:20px; color:#8b9bb4; text-decoration:none; font-size:0.9rem; }
-    .back:hover { color:#4fc3f7; }
-    .note { font-size:0.85rem; color:#6b7a94; font-style:italic; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Tita Dev</title>
+<meta name="description" content="Privacy policy of Tita Dev and its applications.">
+<link rel="icon" href="assets/icon-estudio.png">
+<script>
+(function(){var d=document.documentElement,t,l;try{t=localStorage.getItem('theme');l=localStorage.getItem('idioma')}catch(e){}
+if(t)d.dataset.theme=t;d.lang=l||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en')})();
+</script>
+<style>
+:root{--bg:#07131c;--card:#0e2231;--line:#1d3a4f;--ink:#eaf2f5;--mist:#9db3c0;--river:#5cc8d7;--accent:#f2c46d;color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f8fa;--card:#fff;--line:#cddde4;--ink:#0b2330;--mist:#47616f;--river:#0a6c7d;--accent:#8a5300;color-scheme:light}}
+:root[data-theme=light]{--bg:#f3f8fa;--card:#fff;--line:#cddde4;--ink:#0b2330;--mist:#47616f;--river:#0a6c7d;--accent:#8a5300;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:auto;padding:20px 22px}
+a{color:var(--river)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;align-items:center;gap:12px}
+nav a{margin-right:auto;text-decoration:none;font-weight:700}
+button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-width:44px;height:38px;font:700 .9rem system-ui;cursor:pointer}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,9vw,3.2rem);margin:36px 0 10px}
+h2{font-size:1.4rem;margin:36px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+p,li{color:var(--mist)}
+ul{padding-left:20px}
+li{margin:8px 0}
+strong{color:var(--ink)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;color:var(--mist);font-size:.9rem}
+html[lang=es] .en,html[lang=en] .es{display:none}
+</style>
 </head>
 <body>
-  <a href="index.html" class="back">← Back to studio</a>
-  <div class="container">
-    <h1>Privacy Policy of Tita Dev</h1>
-    <p><strong>Last updated:</strong> December 27, 2026</p>
+<div class="wrap">
+<nav>
+  <a href="index.html">Tita Dev</a>
+  <button id="lang"></button>
+  <button id="theme" aria-label="Light or dark theme">◐</button>
+</nav>
 
-    <h2>1. Data Controller</h2>
-    <p>The data controller is <strong>Tita Dev</strong> (indie developer). Contact: <a href="mailto:titadev@proton.me">titadev@proton.me</a>. We do not operate servers that store your personal data.</p>
+<main class="en">
+<h1>Privacy Policy</h1>
+<p>Last updated: December 27, 2026</p>
+<h2>1. Data controller</h2>
+<p><strong>Tita Dev</strong> (indie developer). Contact: <a href="mailto:titadev@proton.me">titadev@proton.me</a>. We do not operate servers that store your personal data.</p>
+<h2>2. No ads, accounts or profiles</h2>
+<p>Piscaven, a weather and solunar app for fishing and hunting, shows no ads, requires no account and does not use an advertising identifier. We do not build profiles about you or sell your data.</p>
+<h2>3. What is used and why</h2>
+<ul>
+<li><strong>Location (precise or approximate, as you allow):</strong> only with your permission, to show the forecast and the name of your area. Coordinates are sent to the services below. We do not receive or store them.</li>
+<li><strong>Search text and selected places:</strong> to find locations and show their forecast and maps.</li>
+<li><strong>IP address:</strong> received by those services when your device connects.</li>
+</ul>
+<p>Legal basis (GDPR): device location is processed with your consent (Art. 6(1)(a)).</p>
+<h2>4. Third-party services</h2>
+<p>Each one receives your IP address and the data needed to answer, under its own policies:</p>
+<ul>
+<li><a href="https://www.met.no/en/About-us/privacy">MET Norway</a>: weather forecast.</li>
+<li><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>: location names.</li>
+<li><a href="https://www.geoapify.com/">Geoapify</a> and <a href="https://locationiq.com/">LocationIQ</a>: place search and location names.</li>
+<li><a href="https://openfreemap.org/">OpenFreeMap</a>: maps.</li>
+<li><a href="https://www.earthdata.nasa.gov/">NASA GIBS</a>: satellite precipitation imagery.</li>
+</ul>
+<h2>5. Data on your device</h2>
+<p>Saved locations, settings and cached forecasts stay on your device. Clearing the app's data or uninstalling it removes them.</p>
+<h2>6. International transfers</h2>
+<p>These services may process data outside your country. We do not control where.</p>
+<h2>7. Your rights</h2>
+<p>You can deny or withdraw location permission in your device settings and search places manually. To ask about, correct or delete personal data, write to us; we use your address and message to reply. You may also contact your local data protection authority.</p>
+</main>
 
-    <h2>2. No Ads, Accounts or Profiles</h2>
-    <p>Piscaven, a weather and solunar forecast app for fishing and hunting, shows no ads, requires no account and does not use an advertising identifier. We do not build profiles about you and we do not sell your data.</p>
+<main class="es">
+<h1>Política de privacidad</h1>
+<p>Última actualización: 27 de diciembre de 2026</p>
+<h2>1. Responsable de los datos</h2>
+<p><strong>Tita Dev</strong> (desarrollador independiente). Contacto: <a href="mailto:titadev@proton.me">titadev@proton.me</a>. No tenemos servidores que almacenen tus datos personales.</p>
+<h2>2. Sin anuncios, cuentas ni perfiles</h2>
+<p>Piscaven, una app de clima y solunar para pesca y caza, no muestra anuncios, no pide cuenta y no usa identificador de publicidad. No armamos perfiles sobre vos ni vendemos tus datos.</p>
+<h2>3. Qué se usa y para qué</h2>
+<ul>
+<li><strong>Ubicación (precisa o aproximada, según lo permitas):</strong> solo con tu permiso, para mostrar el pronóstico y el nombre de tu zona. Las coordenadas se envían a los servicios de abajo. Nosotros no las recibimos ni guardamos.</li>
+<li><strong>Texto de búsqueda y lugares elegidos:</strong> para encontrar lugares y mostrar su pronóstico y mapas.</li>
+<li><strong>Dirección IP:</strong> la reciben esos servicios cuando tu dispositivo se conecta.</li>
+</ul>
+<p>Base legal (RGPD): la ubicación del dispositivo se trata con tu consentimiento (art. 6.1.a).</p>
+<h2>4. Servicios de terceros</h2>
+<p>Cada uno recibe tu IP y los datos necesarios para responder, según sus propias políticas:</p>
+<ul>
+<li><a href="https://www.met.no/en/About-us/privacy">MET Norway</a>: pronóstico del tiempo.</li>
+<li><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>: nombres de lugares.</li>
+<li><a href="https://www.geoapify.com/">Geoapify</a> y <a href="https://locationiq.com/">LocationIQ</a>: búsqueda y nombres de lugares.</li>
+<li><a href="https://openfreemap.org/">OpenFreeMap</a>: mapas.</li>
+<li><a href="https://www.earthdata.nasa.gov/">NASA GIBS</a>: imágenes satelitales de lluvia.</li>
+</ul>
+<h2>5. Datos en tu dispositivo</h2>
+<p>Los lugares guardados, ajustes y pronósticos en caché quedan en tu dispositivo. Se borran al limpiar los datos de la app o desinstalarla.</p>
+<h2>6. Transferencias internacionales</h2>
+<p>Estos servicios pueden tratar datos fuera de tu país. No controlamos dónde.</p>
+<h2>7. Tus derechos</h2>
+<p>Podés negar o retirar el permiso de ubicación en los ajustes y buscar lugares a mano. Para consultar, corregir o borrar datos personales, escribinos; usamos tu dirección y mensaje para responder. También podés acudir a la autoridad de protección de datos de tu país.</p>
+</main>
 
-    <h2>3. What Is Used and Why</h2>
-    <ul>
-      <li><strong>Location (precise or approximate, as you allow):</strong> used only with your permission, to show the forecast and the name of your area. The coordinates are sent to the services listed below. We do not receive or store them.</li>
-      <li><strong>Search text and selected places:</strong> used to find locations and show their forecast and maps.</li>
-      <li><strong>IP address:</strong> received by those services when your device connects to them.</li>
-    </ul>
-    <p class="note">Legal basis (GDPR): device location is processed on the basis of your consent (Art. 6(1)(a)).</p>
-
-    <h2>4. Third-Party Services</h2>
-    <p>Each service receives your IP address and the data needed to answer the request, under its own policies:</p>
-    <ul>
-      <li><strong>MET Norway</strong> (weather forecast): <a href="https://www.met.no/en/About-us/privacy" target="_blank" rel="noopener">met.no/en/About-us/privacy</a></li>
-      <li><strong>OpenStreetMap</strong> (location names): <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a></li>
-      <li><strong>Geoapify</strong> (place search and location names): <a href="https://www.geoapify.com/" target="_blank" rel="noopener">geoapify.com</a></li>
-      <li><strong>LocationIQ</strong> (place search and location names): <a href="https://locationiq.com/" target="_blank" rel="noopener">locationiq.com</a></li>
-      <li><strong>OpenFreeMap</strong> (maps): <a href="https://openfreemap.org/" target="_blank" rel="noopener">openfreemap.org</a></li>
-      <li><strong>NASA GIBS</strong> (satellite precipitation imagery): <a href="https://www.earthdata.nasa.gov/" target="_blank" rel="noopener">earthdata.nasa.gov</a></li>
-    </ul>
-
-    <h2>5. Data on Your Device</h2>
-    <p>Saved locations, settings and cached forecasts are stored on your device. Clearing the app's data or uninstalling it removes them.</p>
-
-    <h2>6. International Transfers</h2>
-    <p>The services above may process data outside your country. We do not control where they process it.</p>
-
-    <h2>7. Your Rights</h2>
-    <ul>
-      <li>You can deny or withdraw the location permission at any time in your device settings, and search for places manually.</li>
-      <li>To ask about, correct or delete personal data, write to <a href="mailto:titadev@proton.me">titadev@proton.me</a>. If you email us, we receive your address and message and use them to reply.</li>
-      <li>You may also contact your local data protection authority.</li>
-    </ul>
-
-    <h2>8. Contact</h2>
-    <p>Questions about this policy: <a href="mailto:titadev@proton.me">titadev@proton.me</a>.</p>
-  </div>
+<footer>© 2026 Tita Dev</footer>
+</div>
+<script>
+var d=document.documentElement,b=document.getElementById('lang');
+function paint(){b.textContent=d.lang==='es'?'EN':'ES';b.setAttribute('aria-label',d.lang==='es'?'Switch to English':'Cambiar a español')}
+b.onclick=function(){d.lang=d.lang==='es'?'en':'es';paint();try{localStorage.setItem('idioma',d.lang)}catch(e){}};
+document.getElementById('theme').onclick=function(){
+var now=d.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+d.dataset.theme=now==='dark'?'light':'dark';
+try{localStorage.setItem('theme',d.dataset.theme)}catch(e){}};
+paint();
+</script>
 </body>
 </html>
