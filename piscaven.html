@@ -22,39 +22,38 @@ body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system
 .wrap{max-width:980px;margin-left:auto;margin-right:auto;padding-left:22px;padding-right:22px}
 a{color:var(--river)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+svg.i{width:22px;height:22px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 nav{display:flex;align-items:center;gap:12px;padding-top:20px}
 nav a{margin-right:auto;text-decoration:none;font-weight:700}
 nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-width:44px;height:38px;font:700 .9rem system-ui;cursor:pointer}
 h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.1}
-.hero{display:grid;gap:44px;align-items:center;padding-top:44px;padding-bottom:72px;animation:up .7s ease both}
-@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.hero{display:grid;gap:44px;align-items:center;padding-top:44px;padding-bottom:72px}
 .icon{width:92px;height:92px;border-radius:22px;margin-bottom:18px}
 h1{font-size:clamp(3rem,12vw,4.8rem);margin-bottom:12px}
 .lead{font-size:1.25rem;color:var(--mist)}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{border:1px solid var(--line);border-radius:8px;padding:13px 22px;font:700 1rem system-ui;background:var(--card);color:var(--ink);text-decoration:none}
+.row{display:grid;gap:12px;margin-top:26px;max-width:380px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:14px 20px;font:700 1rem system-ui;background:var(--card);color:var(--ink);text-decoration:none}
 button.btn{cursor:pointer}
 .main{background:#f2c46d;border-color:#f2c46d;color:#07131c}
 .phone{width:100%;max-width:320px;margin:auto;background:linear-gradient(160deg,#0c5573,#062b3f);color:#fff;border:8px solid #010a10;border-radius:38px;padding:26px 22px;box-shadow:0 30px 60px #0006}
 .phone b{display:block;font-size:1.15rem}
 .temp{font-size:4rem;line-height:1.1;margin:8px 0}
-.phone svg{width:100%;display:block;margin:12px 0}
+.phone .wave{width:100%;display:block;margin:12px 0}
 .tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:.85rem}
 .tags span{background:#ffffff14;border-radius:8px;padding:8px 10px}
 .phone small{display:block;margin-top:14px;opacity:.75}
 section{border-top:1px solid var(--line);padding-top:56px;padding-bottom:56px}
 h2{font-size:2rem;margin-bottom:14px}
 p{max-width:64ch;color:var(--mist);margin-bottom:12px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:24px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,transform .2s}
-.box:hover{border-color:var(--river);transform:translateY(-3px)}
-.box h3{font-size:1.05rem}
-.box p{margin:6px 0 0}
-.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.shots img{width:230px;border-radius:20px;border:1px solid var(--line);scroll-snap-align:start}
+.panel{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 22px;margin-top:22px;display:grid;column-gap:36px}
+.panel li{display:flex;gap:16px;align-items:flex-start;padding:18px 0}
+.panel svg{width:26px;height:26px;color:var(--river);margin-top:2px}
+.panel b{display:block}
+.panel span{color:var(--mist);font-size:.95rem;display:block}
+.shots{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px}
+.shots img{width:230px;border-radius:20px;border:1px solid var(--line)}
 footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;color:var(--mist);font-size:.9rem}
-@media(min-width:760px){.hero{grid-template-columns:1.2fr 1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero{animation:none}.box{transition:none}.box:hover{transform:none}}
+@media(min-width:760px){.hero{grid-template-columns:1.2fr 1fr}.panel{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -70,15 +69,15 @@ footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;col
     <h1>Piscaven</h1>
     <p class="lead" data-es="Clima, luna y horarios de actividad para saber cuándo salir a pescar o cazar.">Weather, moon and activity times to know when to go fishing or hunting.</p>
     <div class="row">
-      <a class="btn main" href="#download" data-es="Descarga para Android: muy pronto">Android download: coming soon</a>
-      <button class="btn" id="share" data-es="Compartir">Share</button>
+      <a class="btn main" href="#download"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span data-es="Descarga para Android: muy pronto">Android download: coming soon</span></a>
+      <button class="btn" id="share"><svg class="i" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span data-es="Compartir">Share</span></button>
     </div>
   </div>
   <div class="phone">
     <b data-es="Actividad de pesca: Alta">Fishing activity: High</b>
     <div class="temp">27°</div>
     <span data-es="Luna gibosa menguante">Waning gibbous moon</span>
-    <svg viewBox="0 0 260 80" aria-hidden="true"><path d="M0 58C30 55 40 20 70 26S105 62 135 52S180 10 205 24S240 56 260 46" fill="none" stroke="#5ee0b0" stroke-width="3"/></svg>
+    <svg class="wave" viewBox="0 0 260 80" aria-hidden="true"><path d="M0 58C30 55 40 20 70 26S105 62 135 52S180 10 205 24S240 56 260 46" fill="none" stroke="#5ee0b0" stroke-width="3"/></svg>
     <div class="tags"><span data-es="Viento 15 km/h">Wind 15 km/h</span><span>1009 hPa</span><span>04:59–05:59</span><span>16:31–17:31</span></div>
     <small data-es="Pantalla de ejemplo">Example screen</small>
   </div>
@@ -87,14 +86,14 @@ footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;col
 <main class="wrap">
   <section>
     <h2 data-es="Todo antes de salir">Everything before you head out</h2>
-    <div class="grid">
-      <div class="box"><h3 data-es="Actividad por hora">Activity by the hour</h3><p data-es="Para pesca y para caza.">For fishing and for hunting.</p></div>
-      <div class="box"><h3 data-es="Luna y solunar">Moon and solunar</h3><p data-es="Fase lunar y períodos mayores y menores.">Moon phase, major and minor periods.</p></div>
-      <div class="box"><h3 data-es="7 días">7-day forecast</h3><p data-es="Temperatura, viento, lluvia y presión.">Temperature, wind, rain and pressure.</p></div>
-      <div class="box"><h3 data-es="Alertas">Weather alerts</h3><p data-es="Avisos de condiciones de riesgo.">Warnings about risky conditions.</p></div>
-      <div class="box"><h3 data-es="Lluvia satelital">Satellite rain</h3><p data-es="Precipitación en el mapa.">Precipitation on the map.</p></div>
-      <div class="box"><h3 data-es="Tus lugares">Your spots</h3><p data-es="Más de 60.000 ciudades, mapa y tu ubicación.">Over 60,000 cities, a map and your location.</p></div>
-    </div>
+    <ul class="panel">
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b data-es="Actividad por hora">Activity by the hour</b><span data-es="Para pesca y para caza.">For fishing and for hunting.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><div><b data-es="Luna y solunar">Moon and solunar</b><span data-es="Fase lunar y períodos mayores y menores.">Moon phase, major and minor periods.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><div><b data-es="7 días">7-day forecast</b><span data-es="Temperatura, viento, lluvia y presión.">Temperature, wind, rain and pressure.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></svg><div><b data-es="Alertas">Weather alerts</b><span data-es="Avisos de condiciones de riesgo.">Warnings about risky conditions.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M17.5 16a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.7 1A4 4 0 0 0 6 16zM8 19v2M12 19v2M16 19v2"/></svg><div><b data-es="Lluvia satelital">Satellite rain</b><span data-es="Precipitación en el mapa.">Precipitation on the map.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b data-es="Tus lugares">Your spots</b><span data-es="Más de 60.000 ciudades, mapa y tu ubicación.">Over 60,000 cities, a map and your location.</span></div></li>
+    </ul>
   </section>
 
   <section id="gallery" hidden>
@@ -110,7 +109,7 @@ footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;col
     <h2 data-es="Claro y sin vueltas">Straight and simple</h2>
     <p data-es="El puntaje de actividad combina luna, viento, presión, amanecer o atardecer y lluvia. Es una guía, no una garantía.">The activity score combines moon, wind, pressure, sunrise or sunset and rain. It is a guide, not a guarantee.</p>
     <p data-es="Sin cuentas ni anuncios. Para mostrar el pronóstico y los mapas, la app consulta servicios externos como MET Norway.">No accounts, no ads. To show forecasts and maps, the app queries external services such as MET Norway.</p>
-    <p><a href="privacy.html" data-es="Ver la política de privacidad (en inglés)">Read the privacy policy</a></p>
+    <p><a href="privacy.html" data-es="Ver la política de privacidad">Read the privacy policy</a></p>
   </section>
 
   <section id="download">
